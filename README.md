@@ -16,7 +16,8 @@ Specific, surprising, and still funny on the second read.
 
 ## How it works
 
-`main.py` writes the single line to `/output/entry.txt`:
+`main.py` writes the single line to `/output/entry.txt`
+(`$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set):
 
 ```bash
 python3 main.py
